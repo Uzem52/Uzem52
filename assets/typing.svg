@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="60" viewBox="0 0 700 60"><style>
-text{font-family:'Fira Code',Consolas,'Courier New',monospace;font-size:24px;font-weight:600;fill:#8B5CF6;text-anchor:middle;opacity:0;animation:show 12s infinite}
-.t2{animation-delay:3s}.t3{animation-delay:6s}.t4{animation-delay:9s}
-@keyframes show{0%{opacity:0}3%{opacity:1}22%{opacity:1}25%{opacity:0}100%{opacity:0}}
-</style><text class="t1" x="350" y="38">Olá, eu sou Eduardo Davi!</text><text class="t2" x="350" y="38">Estudante de Engenharia de Software</text><text class="t3" x="350" y="38">Desenvolvedor em formação</text><text class="t4" x="350" y="38">Transformando ideias em projetos</text></svg>
