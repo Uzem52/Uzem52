@@ -1,83 +1,103 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:6366F1,100:8B5CF6&height=180&section=header&text=Eduardo%20Davi&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=60&descSize=18"/>
+<img src="./assets/header.svg" alt="Eduardo Davi" width="100%"/>
 
-# Olá! Eu sou o Eduardo 👋
+<img src="./assets/typing.svg" alt="Eduardo Davi - Estudante de Engenharia de Software" width="700"/>
 
-<div align="center">
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Estudante+de+Engenharia+de+Software;Desenvolvedor+em+forma%C3%A7%C3%A3o;Explorando+o+universo+da+programa%C3%A7%C3%A3o;Transformando+ideias+em+projetos" />
+<img src="./assets/badge-software.svg" alt="Software Engineering"/>
+<img src="./assets/badge-learning.svg" alt="Always Learning"/>
+
+<br/><br/>
+
+<img src="./assets/divider.svg" alt="" width="80%"/>
 
 </div>
 
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Uzem52)
+<br/>
 
-</div>
+## 👨‍💻 Sobre mim
 
----
+<table>
+<tr>
+<td width="50%" valign="middle">
 
-## 💫 Sobre mim
+Olá! Sou **Eduardo Davi**, estudante de **Engenharia de Software** e apaixonado pelo universo da tecnologia.
 
-- 🎓 Graduando em Engenharia de Software.
-- 💻 Estudando desenvolvimento web e programação.
-- 🌱 Atualmente aprimorando meus conhecimentos em JavaScript, HTML e CSS.
-- 🚀 Construindo projetos para desenvolver minhas habilidades.
-- 🎯 Em busca de oportunidades para crescer na área de tecnologia.
+Estou desenvolvendo minhas habilidades em programação e desenvolvimento web, criando projetos práticos e explorando novas ferramentas.
+
+- 🎓 Graduando em **Engenharia de Software**
+- 💻 Estudando **desenvolvimento web**
+- 🌱 Aprimorando meus conhecimentos em **JavaScript**
+- 🚀 Desenvolvendo **projetos pessoais e acadêmicos**
+- 🎯 Buscando **oportunidades para crescer** na tecnologia
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+<img src="./assets/code.svg" alt="Resumo em código" width="100%"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 ## 🛠️ Tecnologias e ferramentas
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-A259FF?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<img src="./assets/skills.svg" alt="HTML5, CSS3, JavaScript, Git, GitHub, VS Code e Figma" width="100%"/>
 
 </div>
 
-## 🚀 Projetos
+<br/>
 
-| Projeto | Descrição |
-|:---|:---|
-| 💼 Portfolio | Meu portfólio pessoal desenvolvido com HTML, CSS e JavaScript. |
-| 🧮 Calculadora | Calculadora com operações matemáticas básicas. |
-| 💡 Lâmpada | Projeto interativo utilizando JavaScript. |
-| 🌎 Voa Mais | Plataforma de divulgação de oportunidades educacionais. |
+## 🚀 Projetos em destaque
 
-## 📊 GitHub Stats
+<div align="center">
+<table>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/Uzem52/Portfolio"><img src="./assets/project-portfolio.svg" alt="Portfolio" width="100%"/></a>
+<br/><sub>Meu portfólio pessoal, reunindo projetos e informações.</sub>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/Uzem52/Voa-Mais"><img src="./assets/project-voa-mais.svg" alt="Voa-Mais" width="100%"/></a>
+<br/><sub>Projeto web para praticar front-end e interface.</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+<a href="https://github.com/Uzem52/Calculadora"><img src="./assets/project-calculadora.svg" alt="Calculadora" width="100%"/></a>
+<br/><sub>Calculadora para praticar lógica e manipulação do DOM.</sub>
+</td>
+<td align="center" width="50%">
+<a href="https://github.com/Uzem52/lampada"><img src="./assets/project-lampada.svg" alt="Lampada" width="100%"/></a>
+<br/><sub>Projeto interativo para praticar eventos no navegador.</sub>
+</td>
+</tr>
+</table>
+</div>
+
+<br/>
+
+## 🌐 Vamos nos conectar?
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Uzem52&show_icons=true&theme=tokyonight&hide_border=true&title_color=8B5CF6&icon_color=3B82F6&text_color=FFFFFF&bg_color=0D1117"/>
+<a href="https://github.com/Uzem52"><img src="./assets/badge-github.svg" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn"/></a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uzem52&layout=compact&theme=tokyonight&hide_border=true&title_color=8B5CF6&text_color=FFFFFF&bg_color=0D1117"/>
+<br/><br/>
+
+💜 *"Cada linha de código é mais um passo na minha evolução."*
+
+**Obrigado pela visita! Volte sempre.** 🚀
+
+<br/>
+
+<img src="./assets/footer.svg" alt="" width="100%"/>
 
 </div>
-
----
-
-<div align="center">
-
-### 💜 Sempre aprendendo, evoluindo e construindo.
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:6366F1,100:8B5CF6&height=100&section=footer"/>
-
-</div>
-
-<!--
-**Uzem52/Uzem52** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
