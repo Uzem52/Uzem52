@@ -25,9 +25,10 @@
 
 Olá! Sou **Eduardo Davi**, estudante de **Engenharia de Software** e apaixonado pelo universo da tecnologia.
 
-Estou desenvolvendo minhas habilidades em programação e desenvolvimento web, criando projetos práticos e explorando novas ferramentas.
+Estou desenvolvendo minhas habilidades em programação e desenvolvimento web, criando projetos práticos e explorando novas ferramentas. Meu foco é o **back-end**, área em que estou começando a estudar.
 
 - 🎓 Graduando em **Engenharia de Software**
+- ⚙️ Foco em **back-end** (iniciando os estudos)
 - 💻 Estudando **desenvolvimento web**
 - 🌱 Aprimorando meus conhecimentos em **JavaScript**
 - 🚀 Desenvolvendo **projetos pessoais e acadêmicos**
@@ -88,7 +89,7 @@ Estou desenvolvendo minhas habilidades em programação e desenvolvimento web, c
 <div align="center">
 
 <a href="https://github.com/Uzem52"><img src="./assets/badge-github.svg" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/eduardo-davi-923a683b7/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn"/></a>
+<a href="https://www.linkedin.com/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn"/></a>
 
 <br/><br/>
 
