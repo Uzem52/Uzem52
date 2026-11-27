@@ -88,7 +88,7 @@ Estou desenvolvendo minhas habilidades em programação e desenvolvimento web, c
 <div align="center">
 
 <a href="https://github.com/Uzem52"><img src="./assets/badge-github.svg" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/"><img src="./assets/badge-linkedin.svg" alt="LinkedIn"/></a>
+<a href="www.linkedin.com/in/eduardo-davi-923a683b7"><img src="./assets/badge-linkedin.svg" alt="LinkedIn"/></a>
 
 <br/><br/>
 
