@@ -4,9 +4,11 @@
 
 # Olá! Eu sou o Eduardo 👋
 
-💻 Estudante de Engenharia de Software  
-🚀 Desenvolvedor em formação  
-💜 Apaixonado por tecnologia e inovação
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Estudante+de+Engenharia+de+Software;Desenvolvedor+em+forma%C3%A7%C3%A3o;Explorando+o+universo+da+programa%C3%A7%C3%A3o;Transformando+ideias+em+projetos" />
+
+</div>
 
 [![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Uzem52)
 
